@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>RCD Strategic Solutions | Corporate Profile</title>
+  <meta name="description" content="RCD Strategic Solutions — Strategic Finance, Governance, IFRS, ERP Advisory. Corporate profile, services, credentials, case studies, tender capability, and hosting details." />
+  <style>
+    :root{
+      --primary:#0B3C5D;   /* deep corporate blue */
+      --accent:#5DAE4C;    /* green accent to match logo */
+      --ink:#1D2731;       /* dark slate */
+      --muted:#6B7280;
+      --bg:#F7FAFC;
+      --card:#FFFFFF;
+      --border:#E5E7EB;
+      --radius:16px;
+      --shadow:0 10px 24px rgba(17,24,39,.08);
+      --max:1100px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+      color:var(--ink); background:var(--bg); line-height:1.6;
+    }
+    a{color:var(--primary); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .wrap{max-width:var(--max); margin:0 auto; padding:24px}
+    .topbar{
+      position:sticky; top:0; z-index:20;
+      background:rgba(247,250,252,.88); backdrop-filter: blur(10px);
+      border-bottom:1px solid var(--border);
+    }
+    .nav{
+      display:flex; gap:14px; align-items:center; justify-content:space-between;
+      padding:14px 24px; max-width:var(--max); margin:0 auto;
+    }
+    .brand{display:flex; align-items:center; gap:12px;}
+    .brandLogo{
+      width:42px; height:42px; border-radius:12px; overflow:hidden;
+      border:1px solid rgba(11,60,93,.15); background:#fff;
+      display:grid; place-items:center;
+    }
+    .brandLogo img{width:100%; height:100%; object-fit:cover; display:block}
+    .brandText{display:flex; flex-direction:column; gap:2px}
+    .brandText b{color:var(--primary); font-size:15px; letter-spacing:.4px}
+    .brandText span{color:var(--muted); font-size:12.5px}
+    .links{display:flex; gap:14px; flex-wrap:wrap; justify-content:flex-end}
+    .links a{
+      padding:8px 10px; border-radius:12px;
+      border:1px solid transparent; color:var(--ink); font-size:13.5px;
+    }
+    .links a:hover{border-color:var(--border); background:#fff; text-decoration:none}
+
+    .hero{
+      background: radial-gradient(1000px 520px at 20% 15%, rgba(93,174,76,.14), transparent 55%),
+                  radial-gradient(900px 520px at 95% 0%, rgba(11,60,93,.15), transparent 55%),
+                  linear-gradient(180deg, #ffffff 0%, #f7fafc 60%);
+      border-bottom:1px solid var(--border);
+    }
+    .heroGrid{
+      display:grid; gap:18px; grid-template-columns: 1.2fr .8fr;
+      align-items:stretch;
+      padding:44px 24px; max-width:var(--max); margin:0 auto;
+    }
+    .badge{
+      display:inline-flex; gap:10px; align-items:center;
+      padding:8px 12px; border-radius:999px;
+      border:1px solid rgba(93,174,76,.35);
+      background:rgba(93,174,76,.08);
+      color:var(--primary); font-weight:700; font-size:12.5px;
+      width:fit-content;
+    }
+    h1{margin:14px 0 10px; line-height:1.15; color:var(--primary); font-size:38px}
+    .sub{margin:0; color:var(--ink); font-size:16px; max-width:62ch;}
+    .ctaRow{display:flex; gap:12px; flex-wrap:wrap; margin-top:18px}
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center; gap:10px;
+      padding:10px 14px; border-radius:12px; border:1px solid var(--border);
+      background:#fff; color:var(--ink); font-weight:700; font-size:13.5px;
+      box-shadow:0 1px 0 rgba(17,24,39,.02);
+    }
+    .btn.primary{background:var(--primary); color:#fff; border-color:transparent}
+    .btn.accent{background:var(--accent); color:#0b1b12; border-color:transparent}
+    .btn:hover{text-decoration:none}
+
+    .card{
+      background:var(--card); border:1px solid var(--border); border-radius:var(--radius);
+      box-shadow:var(--shadow);
+      padding:18px;
+    }
+    .profile{display:flex; gap:14px; align-items:center;}
+    .avatar{
+      width:84px; height:84px; border-radius:18px;
+      border:1px solid rgba(11,60,93,.15);
+      background:#fff;
+      overflow:hidden;
+      display:grid; place-items:center;
+    }
+    .avatar img{width:100%; height:100%; object-fit:cover; display:block}
+
+    .muted{color:var(--muted)}
+    .kv{display:grid; grid-template-columns: 1fr; gap:10px; margin-top:14px}
+    .kv div{font-size:13.5px}
+    .k{color:var(--muted)}
+    .v{font-weight:750}
+
+    .section{padding:28px 0}
+    .section h2{margin:0 0 10px; color:var(--primary); font-size:24px}
+    .grid3{display:grid; grid-template-columns: repeat(3, 1fr); gap:14px}
+    .grid2{display:grid; grid-template-columns: repeat(2, 1fr); gap:14px}
+
+    .pill{
+      display:inline-flex; padding:6px 10px; border-radius:999px;
+      border:1px solid rgba(11,60,93,.18); background:rgba(11,60,93,.05);
+      font-size:12.5px; color:var(--primary); font-weight:750; margin:4px 6px 0 0;
+    }
+    ul{margin:10px 0 0 18px}
+    li{margin:6px 0}
+
+    .serviceCard h3{margin:0 0 8px; font-size:16px}
+    .serviceCard{position:relative}
+    .serviceCard:before{
+      content:""; position:absolute; inset:0; border-radius:var(--radius);
+      border-top:4px solid var(--accent); pointer-events:none;
+    }
+    .tier{border-left:4px solid var(--accent);}
+    .divider{height:1px; background:var(--border); margin:18px 0}
+    .footer{
+      padding:26px 0 44px;
+      border-top:1px solid var(--border);
+      background:#fff;
+    }
+    .small{font-size:12.5px}
+    .sig{
+      height:64px; border-radius:14px;
+      border:1px dashed rgba(29,39,49,.25);
+      background:linear-gradient(180deg, #fff, #f8fafc);
+      display:flex; align-items:center; justify-content:center;
+      color:var(--muted); font-weight:750;
+    }
+    .mono{font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace}
+    .callout{
+      border:1px solid rgba(93,174,76,.35);
+      background:rgba(93,174,76,.08);
+      border-radius:16px;
+      padding:14px;
+    }
+    code{background:#F3F4F6; padding:2px 6px; border-radius:8px}
+
+    @media print{
+      .topbar{display:none}
+      body{background:#fff}
+      .card{box-shadow:none}
+      a{color:#000}
+    }
+    @media (max-width: 920px){
+      .heroGrid{grid-template-columns:1fr}
+      h1{font-size:32px}
+      .grid3{grid-template-columns:1fr}
+      .grid2{grid-template-columns:1fr}
+      .links{justify-content:flex-start}
+    }
+  </style>
+</head>
+
+<body>
+  <header class="topbar">
+    <nav class="nav">
+      <div class="brand">
+        <div class="brandLogo" title="RCD Strategic Solutions Logo">
+          <img src="images/rcd-logo.png" alt="RCD Strategic Solutions logo">
+        </div>
+        <div class="brandText">
+          <b>RCD Strategic Solutions</b>
+          <span>Strategic Finance • Governance • IFRS • ERP Advisory</span>
+        </div>
+      </div>
+      <div class="links">
+        <a href="#services">Services</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#tender">Tender Profile</a>
+        <a href="#hosting">Hosting</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="heroGrid">
+      <div>
+        <div class="badge">Premium Corporate Profile • 2026</div>
+        <h1>Financial clarity that drives performance.</h1>
+        <p class="sub">
+          We design executive-level financial architecture, profitability diagnostics, governance frameworks,
+          and ERP-integrated control systems for manufacturing, export-oriented enterprises, SMEs, and
+          development-funded projects.
+        </p>
+
+        <div class="ctaRow">
+          <a class="btn primary" href="#contact">Request a 15-minute call</a>
+          <a class="btn accent" href="https://rcdstrategicsolutions.com" target="_blank" rel="noreferrer">Visit: rcdstrategicsolutions.com</a>
+          <a class="btn" href="#hosting">Hosting / cPanel</a>
+        </div>
+
+        <div style="margin-top:16px">
+          <span class="pill">3-Statement Modeling</span>
+          <span class="pill">Cost Engineering</span>
+          <span class="pill">IFRS / IAS</span>
+          <span class="pill">Working Capital</span>
+          <span class="pill">ERP Controls</span>
+          <span class="pill">Audit Readiness</span>
+        </div>
+      </div>
+
+      <aside class="card">
+        <div class="profile">
+          <div class="avatar" title="Replace with your headshot (recommended)">
+            <!-- Replace this logo with your headshot if you prefer -->
+            <img src="images/rcd-logo.png" alt="Headshot placeholder">
+          </div>
+          <div>
+            <div style="font-weight:900; font-size:16px">Ripon Chandra Das</div>
+            <div class="muted">Founder & Principal Consultant</div>
+            <div class="small muted">Dhaka, Bangladesh • Global Remote Service</div>
+          </div>
+        </div>
+
+        <div class="kv">
+          <div><span class="k">Domain:</span> <span class="v"><a href="https://rcdstrategicsolutions.com" target="_blank" rel="noreferrer">rcdstrategicsolutions.com</a></span></div>
+          <div><span class="k">Credentials:</span> <span class="v">MBA • ACCA SL • CGMA Candidate • CA (ICAB) PL • CMA (Part)</span></div>
+          <div><span class="k">Certifications:</span> <span class="v">Xero • QuickBooks • Lean Six Sigma</span></div>
+        </div>
+
+        <div class="divider"></div>
+        <div class="small">
+          <div><span class="k">Email:</span> <span class="v"><a href="mailto:rcdsolutions@ourstrategic.com">rcdsolutions@ourstrategic.com</a></span></div>
+          <div><span class="k">cPanel:</span> <span class="v"><a href="http://www.rcdstrategicsolutions.com/cpanel" target="_blank" rel="noreferrer">www.rcdstrategicsolutions.com/cpanel</a></span></div>
+          <div><span class="k">WHM:</span> <span class="v"><a href="http://www.rcdstrategicsolutions.com/whm" target="_blank" rel="noreferrer">www.rcdstrategicsolutions.com/whm</a></span></div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <section class="section" id="services">
+      <h2>Core consulting services</h2>
+      <div class="grid3">
+        <div class="card serviceCard">
+          <h3>Strategic Financial Architecture & CFO Advisory</h3>
+          <ul>
+            <li>Integrated 3-statement models</li>
+            <li>IRR / NPV / scenario analysis</li>
+            <li>Working capital optimization</li>
+            <li>Board-level dashboards</li>
+          </ul>
+        </div>
+        <div class="card serviceCard">
+          <h3>Cost & Supply Chain Financial Optimization</h3>
+          <ul>
+            <li>Factory costing & variance systems</li>
+            <li>IAS 02 inventory valuation guidance</li>
+            <li>Waste/yield profitability diagnostics</li>
+            <li>Budgetary control architecture</li>
+          </ul>
+        </div>
+        <div class="card serviceCard">
+          <h3>IFRS, Governance & Compliance Advisory</h3>
+          <ul>
+            <li>IFRS/IAS implementation support</li>
+            <li>Internal controls & audit readiness</li>
+            <li>Regulatory & buyer compliance</li>
+            <li>Governance policy frameworks</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="height:14px"></div>
+
+      <div class="grid2">
+        <div class="card serviceCard">
+          <h3>ERP & Financial Systems Consulting</h3>
+          <ul>
+            <li>ERP financial mapping & control design</li>
+            <li>Process automation and re-engineering</li>
+            <li>Reporting architecture & KPI logic</li>
+          </ul>
+        </div>
+        <div class="card serviceCard">
+          <h3>Audit, Risk & Forensic Advisory</h3>
+          <ul>
+            <li>Fraud risk diagnostics & control testing</li>
+            <li>Internal audit frameworks</li>
+            <li>Inventory & warehouse control reviews</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="credentials">
+      <h2>Credentials & certifications</h2>
+      <div class="grid2">
+        <div class="card">
+          <h3 style="margin-top:0">Professional foundation</h3>
+          <ul>
+            <li>MBA (Accounting & Finance)</li>
+            <li>ACCA (Strategic Level)</li>
+            <li>CGMA Candidate (CIMA)</li>
+            <li>CA Professional Level (ICAB)</li>
+            <li>CMA (Part Qualified)</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3 style="margin-top:0">Selected certifications</h3>
+          <ul>
+            <li>Xero Certified Professional</li>
+            <li>QuickBooks Certified</li>
+            <li>Lean Six Sigma (Black Belt)</li>
+            <li>IFRS Sustainability training (S1/S2 exposure)</li>
+            <li>ERP/SAP business analysis training</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="case-studies">
+      <h2>Detailed case studies</h2>
+      <div class="card">
+        <div class="grid2">
+          <div>
+            <h3 style="margin:0 0 8px">Case 1 — Manufacturing Cost Optimization</h3>
+            <ul>
+              <li>Designed variance-driven costing model aligned with production operations</li>
+              <li>Converted waste/yield points into margin controls</li>
+              <li>Built KPI logic for daily/weekly monitoring</li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin:0 0 8px">Case 2 — IFRS & Inventory Valuation Readiness</h3>
+            <ul>
+              <li>Structured IAS 02 inventory valuation approach and documentation flow</li>
+              <li>Created audit-ready reconciliation logic (physical to ledger)</li>
+              <li>Improved control evidence quality for audit & buyer review</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tender">
+      <h2>Tender-ready government & development project profile</h2>
+      <div class="card">
+        <p>
+          RCD Strategic Solutions supports government, NGO, and development-funded projects with
+          project finance monitoring, budget control, cost audit support, IFRS-aligned reporting,
+          and governance framework implementation.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="hosting">
+      <h2>Domain & hosting access</h2>
+      <div class="card">
+        <div class="callout">
+          <div style="font-weight:900; color:var(--primary)">Primary domain</div>
+          <div class="mono" style="margin-top:6px"><a href="https://rcdstrategicsolutions.com" target="_blank" rel="noreferrer">rcdstrategicsolutions.com</a></div>
+          <div class="small muted" style="margin-top:6px">
+            After DNS propagation, you may also use <span class="mono">https://www.rcdstrategicsolutions.com:2087/</span>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <div class="grid2">
+          <div>
+            <h3 style="margin:0 0 10px">WHM / Server access</h3>
+            <ul class="small">
+              <li><b>IP Address:</b> <span class="mono">http://103.65.139.82:2087/</span></li>
+              <li><b>Hostname:</b> <span class="mono">https://server10.secureserverpanel.com:2087/</span></li>
+              <li><b>Server Name:</b> <span class="mono">server10</span></li>
+              <li><b>Server IP:</b> <span class="mono">103.65.139.82</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3 style="margin:0 0 10px">cPanel / Web access</h3>
+            <ul class="small">
+              <li><b>Website URL:</b> <span class="mono">http://www.rcdstrategicsolutions.com</span></li>
+              <li><b>Control Panel:</b> <span class="mono">http://www.rcdstrategicsolutions.com/cpanel</span></li>
+              <li><b>Web Host Manager:</b> <span class="mono">http://www.rcdstrategicsolutions.com/whm</span></li>
+              <li><b>FTP Hostname:</b> <span class="mono">www.rcdstrategicsolutions.com</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <h3 style="margin:0 0 10px">Nameservers (DNS)</h3>
+        <ul class="small">
+          <li><b>Nameserver 1:</b> <span class="mono">ns10.secureserverpanel.com</span> (<span class="mono">103.65.139.82</span>)</li>
+          <li><b>Nameserver 2:</b> <span class="mono">ns11.secureserverpanel.com</span> (<span class="mono">103.65.139.83</span>)</li>
+        </ul>
+
+        <div class="divider"></div>
+
+        <h3 style="margin:0 0 10px">Mail settings</h3>
+        <ul class="small">
+          <li><b>POP3 Host:</b> <span class="mono">mail.rcdstrategicsolutions.com</span></li>
+          <li><b>SMTP Host:</b> <span class="mono">mail.rcdstrategicsolutions.com</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <div class="small muted">Email</div>
+        <div style="font-weight:900"><a href="mailto:echoripondas@gmail.com">echoripondas@gmail.com</a></div>
+        <div class="small muted" style="margin-top:10px">Website</div>
+        <div style="font-weight:900"><a href="https://rcdstrategicsolutions.com" target="_blank" rel="noreferrer">rcdstrategicsolutions.com</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap small muted">
+      © <span id="y"></span> RCD Strategic Solutions • Strategic Finance & Governance Advisory
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
